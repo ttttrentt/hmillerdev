@@ -1,5 +1,8 @@
 ---
 layout: layouts/base.njk
-templateClass: tmpl-home
+section: home
 ---
 {{ layoutContent | safe }}
+
+{% set postslist = collections.posts %}
+{% include "components/postslist.njk" %}
